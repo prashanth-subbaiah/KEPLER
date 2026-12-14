@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KEPLER · 13-week cash calendar</title><link rel="stylesheet" href="./style.css"></head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="header-inner">
+  <a class="brand" href="./" aria-label="Kepler hiring demo"><i class="orbit" aria-hidden="true"></i>KEPLER</a>
+  <nav aria-label="Main navigation"><a href="./">Hiring demo</a><a href="./calendar.html" aria-current="page">Cash calendar</a><a href="./study.html">Usability study</a></nav>
+</div></header>
+<main id="main">
+  <div class="page-intro"><p class="caption">Fictional payroll calendar <span class="divider">/</span> April–June 2026</p><h1>Can we cover payday?</h1>
+    <p class="intro">A customer plans to pay after payroll falls due. Move the collection or the hire’s first payday to see the lowest cash balance over 13 weeks.</p>
+  </div>
+  <div class="workspace">
+    <section class="input-panel" aria-labelledby="dates-title">
+      <div class="panel-head"><h2 id="dates-title">Payment schedule</h2></div>
+      <form id="dates-form" class="fields-grid">
+        <label class="wide">Scenario currency<select id="currency"><option>USD</option><option>INR</option></select></label>
+        <label>First customer collection<input required type="date" id="collection" value="2026-04-28" min="2026-04-01" max="2026-06-30"></label>
+        <label>First payday for the hire<input required type="date" id="payday" value="2026-04-15" min="2026-04-01" max="2026-06-30"></label>
+      </form>
+      <p class="footnote">Within a day, payments settle before collections. The fictional INR figures use ₹80 per $1.</p>
+    </section>
+    <section class="result" aria-live="polite"><p class="result-label">Lowest projected cash</p><h2 id="low"></h2><p id="cause"></p><p id="shortfall"></p>
+      <figure class="week-chart" id="weekly-chart" aria-hidden="true"><figcaption>Lowest cash each week</figcaption><div id="weekly-plot" class="week-plot"></div><div class="week-range"><span>Week 1</span><span>Week 13</span></div></figure>
+    </section>
+  </div>
+  <section class="assumptions calendar-cash"><h2>Scheduled cash movements</h2><p id="terms"></p><p id="comparison"></p></section>
+  <details><summary>View all 13 weeks</summary><div class="table-scroll" tabindex="0" role="region" aria-label="Weekly cash balances"><table><thead><tr><th>Week of</th><th>Receipts</th><th>Payments</th><th>Lowest cash</th><th>Closing cash</th></tr></thead><tbody id="weeks"></tbody></table></div></details>
+</main><script type="module" src="./calendar.js"></script></body></html>
+

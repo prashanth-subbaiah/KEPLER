@@ -1,0 +1,26 @@
+.calendar-body{border:0;padding:0;margin:0;min-width:0}
+.calendar-panel{padding:clamp(1rem,3vw,1.6rem);margin-bottom:1rem}
+.calendar-panel h2,.calendar-entry h3{margin:0 0 1rem}
+.calendar-panel h3{margin:1rem 0 .5rem}
+.calendar-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.8rem 1rem}
+.calendar-fields input,.calendar-fields select{min-width:0;width:100%}
+.calendar-title,.calendar-actions,.calendar-verdict{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
+.calendar-title,.calendar-verdict{justify-content:space-between;margin-bottom:1rem}
+.calendar-title h2{margin:0}
+.calendar-entry{border-top:1px solid #cdd8d2;margin-top:1rem;padding-top:1rem}
+.calendar-entry .calendar-actions{margin-top:.8rem}
+.calendar-verdict{background:#e8f2ed;border-radius:.5rem;padding:1rem}
+.calendar-verdict strong,.cash-calendar th small,.cash-calendar td small{display:block}
+.calendar-verdict strong{font-size:1.3rem}
+.calendar-pending{background:#fff5db;color:#54411f;border-left:4px solid #986b1f;border-radius:.4rem;padding:1rem;margin-bottom:1rem}
+.calendar-pending p,.calendar-review p{margin:.35rem 0 0}
+.calendar-review{border:0;padding:0;margin:1.2rem 0}
+.calendar-review legend{font-weight:650}
+.calendar-review label{display:flex;align-items:center;gap:.6rem;margin-top:.65rem;cursor:pointer}
+.calendar-review input{width:1.15rem;height:1.15rem;accent-color:#195b45}
+.calendar-gap{font-weight:600;color:#77511a}
+.cash-calendar caption{text-align:left;font-weight:600;padding:.6rem 0}
+.cash-calendar details{margin-top:1rem}
+.cash-calendar summary{cursor:pointer;font-weight:600}
+.cash-calendar .calendar-actions span{font-size:.875rem;color:#435a50}
+

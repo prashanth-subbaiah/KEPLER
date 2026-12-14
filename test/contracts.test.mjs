@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {parseName,parseParams} from '../lib/contracts.mjs';import {defaults} from '../lib/engine.js';
+test('API accepts finite, complete model and strips unrecognized fields',()=>{assert.deepEqual(parseParams({...defaults,owner:'other-user'}),defaults);});
+test('API rejects incomplete, coerced and excessive input',()=>{assert.throws(()=>parseParams({cash:100}));assert.throws(()=>parseParams({...defaults,cash:'100'}));assert.throws(()=>parseParams({...defaults,cash:2e9}));assert.throws(()=>parseParams({...defaults,seed:-1}));assert.throws(()=>parseParams({...defaults,raiseMonth:1.5}));});
+test('scenario names must be present and bounded',()=>{assert.equal(parseName(' My plan '),'My plan');assert.throws(()=>parseName(' '));assert.throws(()=>parseName('x'.repeat(81)));assert.throws(()=>parseName(null));});

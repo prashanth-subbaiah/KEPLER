@@ -1,0 +1,24 @@
+@page { margin: 15mm; size: auto; }
+@media print {
+  :root,body,main { background:white!important; color:#172e35!important; }
+  header { border-bottom:1px solid #879a9f; }
+  header nav,button,#decision-actions,form,.currency-picker,#currency-note,
+  #months-panel,#stress-panel,.no-print { display:none!important; }
+  header,main { width:100%!important; max-width:none!important; margin:0!important; padding:8pt 0!important; }
+  h1 { font-size:24pt!important; }
+  .result,.assumptions { break-inside:avoid; color:#142f35!important; background:white!important; box-shadow:none!important; }
+  .result * { color:#142f35!important; }
+  #brief-context[hidden]:not(:empty) { display:block!important; }
+}
+@media print {
+  .site-header { display:block; }
+  .header-inner { width:100%; min-height:auto; }
+  .brand { color:#172d27; text-decoration:none; }
+  .workspace { display:block; }
+  .input-panel,.coverage { display:none; }
+  .result { display:block; padding:13pt; }
+  .result p { max-width:none; }
+  #brief-context { margin-top:9pt; padding-top:6pt; border-top:1px solid #b5c1b8; }
+  .cash-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .cash-grid > div,.cash-grid > div:first-child { display:block; }
+}

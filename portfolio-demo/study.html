@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>KEPLER · Usability study</title><link rel="stylesheet" href="./style.css"></head>
+<body><a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="header-inner">
+  <a class="brand" href="./" aria-label="Kepler hiring demo"><i class="orbit" aria-hidden="true"></i>KEPLER</a>
+  <nav aria-label="Main navigation"><a href="./">Hiring demo</a><a href="./calendar.html">Cash calendar</a><a href="./study.html" aria-current="page">Usability study</a></nav>
+</div></header>
+<main id="main" class="study-page"><div class="page-intro"><h1>Try the hiring decision</h1><p class="intro">Use a fictional company's forecast to answer two questions. Each task has a three-minute limit and opens the demo in a second tab. Come back here to enter your answer.</p></div>
+<section id="intro" class="panel"><h2>Before you begin</h2>
+<p>Taking part is optional. Your answers and timing stay in this tab until you download the session file. Close the tab to leave. Use the fictional figures and leave names and contact details out of your responses.</p>
+<form id="enrol" class="study-form"><label><span><input type="checkbox" required> I agree to record my answers and task times on this device.</span></label><button>Begin first task</button></form></section>
+<section id="task" class="panel" hidden><h2 id="title"></h2><p id="prompt"></p>
+<a id="start" href="./" target="_blank" rel="noopener">Open demo and start timer</a><p id="clock"></p>
+<form id="response" class="study-form" hidden><label>Earliest affordable month (leave blank if unsure)<input id="month" type="number" min="1" max="24" step="1"></label>
+<label>Your explanation<textarea id="explain" maxlength="600"></textarea></label>
+<label><span><input id="help" type="checkbox"> I received help finding this answer.</span></label><button>Finish task</button></form></section>
+<section id="finish" class="panel" hidden><h2>Download your session</h2><p id="done"></p><label>Which screen or label slowed you down? (Optional)<textarea id="feedback" maxlength="600"></textarea></label><p><button id="download">Download anonymous response</button></p><p>Give the JSON file to the facilitator if you want it included.</p></section>
+<details id="facilitator"><summary>Facilitator results</summary><p>After the sessions, select the response files together. Files are read locally. Choose a comprehension rating for each original explanation before exporting the results.</p>
+<label>Response files<input id="files" type="file" accept=".json,application/json" multiple></label>
+<p id="message" role="status"></p><p id="summary">No responses loaded.</p><div id="records"></div><button id="export" disabled>Download scored summary</button></details>
+</main><script type="module" src="./study.js"></script></body></html>

@@ -1,0 +1,1 @@
+export default function NotFound(){return <main className="status-page"><span className="eyebrow">404</span><h1>Page not found</h1><p>The address may be incomplete, or this page may have moved.</p><a className="btn primary" href="/overview">Open workspace →</a><a className="text-link" href="/login">Sign in</a></main>;}

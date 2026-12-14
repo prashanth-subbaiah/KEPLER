@@ -1,0 +1,48 @@
+name: Verify KEPLER
+on: [push, pull_request]
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - if: ${{ !cancelled() }}
+        run: npm audit --audit-level=high
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - run: npx tsc --noEmit
+      - run: npx playwright install --with-deps chromium
+      - run: npm run build:demo
+      - run: node scripts/check-demo-currencies.mjs
+      - run: node scripts/check-study.mjs
+      - run: node --test test/ledger-upgrade.integration.mjs
+      - run: npm run test:browser
+      - name: Exercise the authenticated API on a fresh local database
+        env:
+          KEPLER_TEST_URL: http://127.0.0.1:8791
+        run: |
+          node scripts/browser-test-server.mjs > "$RUNNER_TEMP/kepler-worker.log" 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          curl --fail --retry 30 --retry-connrefused --retry-delay 1 "$KEPLER_TEST_URL/login" --output /dev/null
+          npm run test:integration
+          kill "$server"
+          wait "$server" || true
+          state=$(ls -td .sites-runtime/browser-tests/state-* | head -1)
+          node scripts/verify-cash-restore.mjs "$state" "$RUNNER_TEMP/kepler-restore"

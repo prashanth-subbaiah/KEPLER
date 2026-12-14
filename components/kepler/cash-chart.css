@@ -1,0 +1,9 @@
+.forecast-plot{margin:8px clamp(10px,2.5vw,28px) 14px;min-width:0;color:#193a31;font-variant-numeric:tabular-nums}
+.forecast-plot svg{width:100%;display:block;overflow:visible;touch-action:pan-y}
+.forecast-plot text{font:11px system-ui,sans-serif;fill:#51645c}
+.plot-grid{stroke:#dce3dd}.plot-band{fill:#d2e5d9}.plot-median{stroke:#236453;stroke-width:2.8;fill:none;stroke-linejoin:round}
+.plot-reserve{stroke:#955a25;stroke-dasharray:6 4;stroke-width:1.6}.plot-guide{stroke:#60756e;stroke-dasharray:3 4}.plot-point{fill:#175645;stroke:white;stroke-width:2}
+.plot-legend{display:flex;align-items:center;justify-content:center;gap:8px 20px;flex-wrap:wrap;margin:8px 0 20px;font-size:12px;color:#435b50}
+.plot-legend span{display:inline-flex;gap:6px;align-items:center}.plot-legend span::before{content:'';width:17px;border-top:3px solid #236453}.plot-legend span:nth-child(2)::before{border:0;height:9px;background:#d2e5d9}.plot-legend span:nth-child(3)::before{border-top:2px dashed #955a25}
+.plot-inspector{padding:14px 18px;border:1px solid #d6dfd6;background:#f4f7f1;border-radius:10px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.plot-inspector label,.plot-inspector div{display:grid;gap:5px}.plot-inspector label,.plot-inspector span{font-size:12px;color:#435b50}.plot-inspector select{font:inherit;color:#244237;background:white;border:1px solid #afc1b6;padding:7px;border-radius:5px}.plot-inspector strong{font-size:20px;color:#174b3b}
+@media print{.forecast-plot{break-inside:avoid}.plot-inspector{display:none}}

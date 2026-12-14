@@ -1,0 +1,222 @@
+[
+  {
+    "name": "@base-ui/react",
+    "version": "1.7.0",
+    "license": "MIT"
+  },
+  {
+    "name": "@cloudflare/vite-plugin",
+    "version": "1.37.1",
+    "license": "MIT"
+  },
+  {
+    "name": "@cloudflare/workers-types",
+    "version": "4.20260515.1",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "@hookform/resolvers",
+    "version": "5.7.1",
+    "license": "MIT"
+  },
+  {
+    "name": "@shadcn/react",
+    "version": "0.3.0",
+    "license": "MIT"
+  },
+  {
+    "name": "@tailwindcss/postcss",
+    "version": "4.2.1",
+    "license": "MIT"
+  },
+  {
+    "name": "@types/node",
+    "version": "22.19.19",
+    "license": "MIT"
+  },
+  {
+    "name": "@types/react",
+    "version": "19.2.14",
+    "license": "MIT"
+  },
+  {
+    "name": "@types/react-dom",
+    "version": "19.2.3",
+    "license": "MIT"
+  },
+  {
+    "name": "@vitejs/plugin-react",
+    "version": "6.0.2",
+    "license": "MIT"
+  },
+  {
+    "name": "@vitejs/plugin-rsc",
+    "version": "0.5.26",
+    "license": "MIT"
+  },
+  {
+    "name": "class-variance-authority",
+    "version": "0.7.1",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "clsx",
+    "version": "2.1.1",
+    "license": "MIT"
+  },
+  {
+    "name": "cmdk",
+    "version": "1.1.1",
+    "license": "MIT"
+  },
+  {
+    "name": "date-fns",
+    "version": "4.4.0",
+    "license": "MIT"
+  },
+  {
+    "name": "drizzle-kit",
+    "version": "0.31.10",
+    "license": "MIT"
+  },
+  {
+    "name": "drizzle-orm",
+    "version": "0.45.2",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "embla-carousel-react",
+    "version": "8.6.0",
+    "license": "MIT"
+  },
+  {
+    "name": "eslint",
+    "version": "9.39.4",
+    "license": "MIT"
+  },
+  {
+    "name": "eslint-config-next",
+    "version": "16.3.4",
+    "license": "MIT"
+  },
+  {
+    "name": "input-otp",
+    "version": "1.4.2",
+    "license": "MIT"
+  },
+  {
+    "name": "json-rpc-2.0",
+    "version": "1.7.1",
+    "license": "MIT"
+  },
+  {
+    "name": "lucide-react",
+    "version": "1.31.0",
+    "license": "ISC"
+  },
+  {
+    "name": "next",
+    "version": "16.3.4",
+    "license": "MIT"
+  },
+  {
+    "name": "next-themes",
+    "version": "0.4.6",
+    "license": "MIT"
+  },
+  {
+    "name": "radix-ui",
+    "version": "1.6.7",
+    "license": "MIT"
+  },
+  {
+    "name": "raw-body",
+    "version": "3.0.2",
+    "license": "MIT"
+  },
+  {
+    "name": "react",
+    "version": "19.2.6",
+    "license": "MIT"
+  },
+  {
+    "name": "react-day-picker",
+    "version": "10.0.1",
+    "license": "MIT"
+  },
+  {
+    "name": "react-dom",
+    "version": "19.2.6",
+    "license": "MIT"
+  },
+  {
+    "name": "react-hook-form",
+    "version": "7.85.0",
+    "license": "MIT"
+  },
+  {
+    "name": "react-resizable-panels",
+    "version": "4.12.2",
+    "license": "MIT"
+  },
+  {
+    "name": "react-server-dom-webpack",
+    "version": "19.2.6",
+    "license": "MIT"
+  },
+  {
+    "name": "recharts",
+    "version": "3.8.0",
+    "license": "MIT"
+  },
+  {
+    "name": "sonner",
+    "version": "2.0.8",
+    "license": "MIT"
+  },
+  {
+    "name": "tailwind-merge",
+    "version": "3.6.0",
+    "license": "MIT"
+  },
+  {
+    "name": "tailwindcss",
+    "version": "4.2.1",
+    "license": "MIT"
+  },
+  {
+    "name": "tw-animate-css",
+    "version": "1.4.0",
+    "license": "MIT"
+  },
+  {
+    "name": "typescript",
+    "version": "5.9.3",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "vaul",
+    "version": "1.1.2",
+    "license": "MIT"
+  },
+  {
+    "name": "vinext",
+    "version": "1.0.0-beta.5",
+    "license": "MIT"
+  },
+  {
+    "name": "vite",
+    "version": "8.0.13",
+    "license": "MIT"
+  },
+  {
+    "name": "wrangler",
+    "version": "4.92.0",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "zod",
+    "version": "3.25.76",
+    "license": "MIT"
+  }
+]

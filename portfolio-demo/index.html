@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KEPLER · Hiring decision</title><link rel="stylesheet" href="./style.css"><link rel="stylesheet" media="print" href="./print.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="header-inner">
+  <a class="brand" href="./" aria-label="Kepler hiring demo"><i class="orbit" aria-hidden="true"></i>KEPLER</a>
+  <nav aria-label="Main navigation"><a href="./" aria-current="page">Hiring demo</a><a href="./calendar.html">Cash calendar</a><a href="./study.html">Usability study</a></nav>
+</div></header>
+<main id="main">
+  <div class="page-intro">
+    <p class="caption">Sora Instruments <span class="divider">/</span> Fictional company</p>
+    <h1>When can we hire our first engineer?</h1>
+    <p class="intro">Keep at least <strong id="reserve">$100,000</strong> at every month-end through month 24 in 90% or more of simulated outcomes.</p>
+  </div>
+  <div class="workspace">
+    <section class="input-panel" aria-labelledby="assumptions-title">
+      <div class="panel-head">
+        <h2 id="assumptions-title">Offer assumptions</h2>
+        <fieldset class="currency-picker">
+          <legend class="sr-only">Scenario currency</legend>
+          <div class="currency-options">
+            <label><input type="radio" name="currency" id="currency-usd" value="USD" checked><span>USD</span></label>
+            <label><input type="radio" name="currency" id="currency-inr" value="INR"><span>INR</span></label>
+          </div>
+        </fieldset>
+      </div>
+      <form id="offer" class="fields-grid">
+        <label class="wide"><span>Monthly cost including benefits (<span id="cost-currency">USD</span>)</span><input type="number" id="cost" required min="0" max="1000000000" step="1" value="20000"></label>
+        <label>Decision date<select id="period"><option value="0">Original forecast</option><option value="1">After month one closes</option></select></label>
+        <label>Minimum payroll payments<input id="minimum" type="number" required min="1" max="36" step="1" value="1"></label>
+        <button type="submit">Test offer</button>
+      </form>
+    </section>
+    <section class="result" aria-live="polite">
+      <p class="result-label">Earliest qualifying start</p><h2 id="verdict">Calculating…</h2>
+      <p id="tested"></p>
+      <div class="coverage" id="coverage" hidden aria-hidden="true"><div class="coverage-track"><i id="coverage-fill"></i></div><span>90% target</span></div>
+      <p id="counts"></p><p id="previous"></p><p id="comparison"></p>
+    </section>
+  </div>
+  <section class="assumptions">
+    <h2>Cash assumptions</h2><p>The offer adds one fixed monthly payroll cost and no revenue. Check the cash calendar for payments due before collections.</p>
+    <dl class="cash-grid">
+      <div><dt>Opening cash</dt><dd id="opening-cash"></dd></div>
+      <div><dt>Monthly receipts</dt><dd id="receipts"></dd></div>
+      <div><dt>Monthly spending before hire</dt><dd id="spending"></dd></div>
+    </dl><p id="facts" class="footnote"></p>
+      <p id="currency-note" class="footnote">Each currency keeps its own offer. The fictional INR figures use ₹80 per $1.</p>
+  </section>
+  <details id="months-panel"><summary>Compare other start dates</summary><div class="table-scroll" tabindex="0" role="region" aria-label="Start date comparison"><table><thead><tr><th>Start date</th><th>Payroll payments</th><th>Outcomes preserving reserve</th><th>Meets both targets</th></tr></thead><tbody id="dates"></tbody></table></div></details>
+  <details id="stress-panel"><summary>What if the hire costs 20% more?</summary><p id="stress"></p></details>
+</main><script type="module" src="./demo.js"></script></body></html>
+
