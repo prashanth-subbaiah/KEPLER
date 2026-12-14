@@ -2,7 +2,7 @@ name: Verify KEPLER
 on: [push, pull_request]
 jobs:
   quality:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
@@ -15,7 +15,7 @@ jobs:
       - if: ${{ !cancelled() }}
         run: npm audit --audit-level=high
   verify:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
